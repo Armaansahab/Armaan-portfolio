@@ -63,6 +63,20 @@ const Hero = () => {
             >
               Get In Touch
             </Button>
+            <Button 
+              variant="default"
+              size="lg"
+              asChild
+              className="bg-primary text-primary-foreground hover:bg-primary/90"
+            >
+              <a 
+                href="/cv-armaan-ali.pdf" 
+                download="Armaan-Ali-CV.pdf"
+                className="no-underline"
+              >
+                Download CV
+              </a>
+            </Button>
           </div>
 
           <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-float">
