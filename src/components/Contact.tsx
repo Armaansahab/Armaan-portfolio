@@ -59,14 +59,14 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "sayedarmanalishi95@gmail.com",
-      href: "mailto:sayedarmanalishi95@gmail.com"
+      value: "asyedarmaan345@gmail.com",
+      href: "mailto:asyedarmaan345@gmail.com"
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+91 9889558498",
-      href: "tel:+919889558498"
+      value: "+91 7049369058",
+      href: "tel:+917049369058"
     },
     {
       icon: MapPin,

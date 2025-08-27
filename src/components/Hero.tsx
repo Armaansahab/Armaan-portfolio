@@ -28,19 +28,19 @@ const Hero = () => {
           </div>
 
           <div className="flex flex-wrap gap-4 justify-center items-center">
-            <a href="tel:+919889558498" className="flex items-center gap-2 text-white/90 hover:text-white transition-colors">
+            <a href="tel:+917049369058" className="flex items-center gap-2 text-white/90 hover:text-white transition-colors">
               <Phone size={18} />
-              <span>+91 9889558498</span>
+              <span>+91 7049369058</span>
             </a>
-            <a href="mailto:sayedarmanalishi95@gmail.com" className="flex items-center gap-2 text-white/90 hover:text-white transition-colors">
+            <a href="mailto:asyedarmaan345@gmail.com" className="flex items-center gap-2 text-white/90 hover:text-white transition-colors">
               <Mail size={18} />
-              <span>sayedarmanalishi95@gmail.com</span>
+              <span>asyedarmaan345@gmail.com</span>
             </a>
-            <a href="https://linkedin.com/in/syedarmaan-ali" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white/90 hover:text-white transition-colors">
+            <a href="https://www.linkedin.com/in/syed-armaan-833755211" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white/90 hover:text-white transition-colors">
               <Linkedin size={18} />
               <span>LinkedIn</span>
             </a>
-            <a href="https://github.com/armaan-ali" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white/90 hover:text-white transition-colors">
+            <a href="https://github.com/Armaansahab" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white/90 hover:text-white transition-colors">
               <Github size={18} />
               <span>GitHub</span>
             </a>
@@ -70,8 +70,8 @@ const Hero = () => {
               className="bg-primary text-primary-foreground hover:bg-primary/90"
             >
               <a 
-                href="/cv-armaan-ali.pdf" 
-                download="Armaan-Ali-CV.pdf"
+                href="/cv-armaan.pdf" 
+                download="cv-armaan.pdf"
                 className="no-underline"
               >
                 Download CV

@@ -5,26 +5,18 @@ import { Calendar, MapPin } from "lucide-react";
 const Experience = () => {
   const experiences = [
     {
-      company: "Teksnet",
-      position: "Software Engineer",
-      duration: "Jan 2023 - June 2024",
-      location: "India",
+      company: "Tienext",
+      position: "Frontend Engineer",
+      duration: "Jul 2024 - Present",
+      location: "Kolkata, India",
       description: "Developed and maintained high-quality web applications using ReactJS and MaterialUI, focusing on performance and responsive design. Collaborated with backend teams to implement seamless communication for payments. Participated in code reviews, testing, and debugging to ensure high-quality, scalable deliverables.",
       technologies: ["ReactJS", "MaterialUI", "JavaScript", "REST APIs"]
     },
     {
-      company: "Dialogic Enterprises",
-      position: "Junior Developer",
-      duration: "Jan 2022 - June 2022", 
-      location: "India",
-      description: "Built a comprehensive School Management System using ReactJS to streamline administrative tasks and enhance communication for parents, teachers, and students. Optimized the application for performance and cross-browser compatibility, leveraging tools like UI and Intelli for efficient development workflows.",
-      technologies: ["ReactJS", "School Management", "UI Libraries", "Cross-browser Compatibility"]
-    },
-    {
-      company: "Orange Analogies",
-      position: "Junior Developer", 
-      duration: "Jan 2021 - June 2021",
-      location: "India",
+      company: "Orange Antelopes",
+      position: "Frontend Developer", 
+      duration: "Jan 2023 - June 2024",
+      location: "Delhi, India",
       description: "Implemented features such as online assignment submissions, emergency notifications, and real-time dashboards for seamless user experience. Worked closely with design teams to implement pixel-perfect interfaces using Angular Material components.",
       technologies: ["Angular", "Angular Material", "Real-time Dashboards", "Notifications"]
     }

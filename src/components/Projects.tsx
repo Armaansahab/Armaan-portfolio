@@ -91,7 +91,7 @@ const Projects = () => {
                 </div>
                 
                 <div className="flex gap-3">
-                  <Button 
+                  {/* <Button 
                     variant="outline"
                     size="sm"
                     className="flex items-center gap-2 border-primary/30 text-primary hover:bg-primary/10"
@@ -101,8 +101,8 @@ const Projects = () => {
                       <ExternalLink size={16} />
                       Live Demo
                     </a>
-                  </Button>
-                  <Button 
+                  </Button> */}
+                  {/* <Button 
                     variant="ghost"
                     size="sm"
                     className="flex items-center gap-2 text-muted-foreground hover:text-foreground"
@@ -112,7 +112,7 @@ const Projects = () => {
                       <Github size={16} />
                       Code
                     </a>
-                  </Button>
+                  </Button> */}
                 </div>
               </CardContent>
             </Card>
