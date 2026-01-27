@@ -11,7 +11,8 @@ const Projects = () => {
       technologies: ["ReactJS", "MaterialUI", "Real-time APIs", "Responsive Design"],
       liveUrl: "#",
       githubUrl: "#",
-      featured: true
+      featured: true,
+      showLiveDemo: false
     },
     {
       title: "E-commerce Platform",
@@ -27,7 +28,8 @@ const Projects = () => {
       technologies: ["ReactJS", "Data Visualization", "Charts", "API Integration"],
       liveUrl: "#",
       githubUrl: "#",
-      featured: false
+      featured: false,
+      showLiveDemo: false
     },
     {
       title: "Product Buying Platform",
@@ -35,12 +37,13 @@ const Projects = () => {
       technologies: ["ReactJS", "TailwindCSS", "Notifications", "Dashboards"],
       liveUrl: "#",
       githubUrl: "#",
-      featured: false
+      featured: false,
+      showLiveDemo: false
     },
     {
       title: "DocBrella App",
       description: "Comprehensive healthcare platform connecting patients with healthcare providers. Features appointment booking, telemedicine consultations, prescription management, and health records storage with secure HIPAA-compliant data handling.",
-      technologies: ["React Native CLI", "Telemedicine", "Healthcare APIs", "Secure Storage"],
+      technologies: ["React Native CLI", "Gluestack", "Telemedicine", "Healthcare APIs", "Secure Storage"],
       liveUrl: "https://play.google.com/store/apps/details?id=com.docbrella.android&hl=en_IN",
       githubUrl: "#",
       featured: true
@@ -48,7 +51,7 @@ const Projects = () => {
     {
       title: "Productiviti",
       description: "Productivity suite mobile application for task management, time tracking, and team collaboration. Includes integrated calendar, project dashboards, and analytics to boost team efficiency.",
-      technologies: ["React Native", "Redux", "REST APIs", "Real-time Updates"],
+      technologies: ["React Native", "Redux", "REST APIs", "Real-time Updates", "Web-Hooks","GlueStack"],
       liveUrl: "https://www.productiviti.io/",
       githubUrl: "#",
       featured: true
@@ -56,7 +59,7 @@ const Projects = () => {
     {
       title: "Wakanda Books",
       description: "All-in-one business management platform empowering African entrepreneurs to streamline operations. Simplifies inventory tracking, invoice generation, sales recording, and financial management. Enables small business owners to minimize administrative overhead and maximize growth opportunities across shops, salons, boutiques, and warehouses.",
-      technologies: ["React Native", "Firebase", "Business Analytics", "Inventory Management"],
+      technologies: ["React Native", "Firebase", "Business Analytics", "Inventory Management", "Context-API"],
       liveUrl: "https://play.google.com/store/apps/details?id=com.titandeploy.apps.wakandabooks",
       githubUrl: "#",
       featured: true
@@ -77,11 +80,10 @@ const Projects = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
           {projects.map((project, index) => (
-            <Card 
+            <Card
               key={index}
-              className={`bg-card-gradient border border-border/50 hover:border-primary/30 transition-all duration-500 hover:shadow-elegant group animate-scale-in ${
-                project.featured ? 'md:col-span-1' : ''
-              }`}
+              className={`bg-card-gradient border border-border/50 hover:border-primary/30 transition-all duration-500 hover:shadow-elegant group animate-scale-in ${project.featured ? 'md:col-span-1' : ''
+                }`}
               style={{ animationDelay: `${index * 200}ms` }}
             >
               <CardHeader>
@@ -104,7 +106,7 @@ const Projects = () => {
               <CardContent className="space-y-6">
                 <div className="flex flex-wrap gap-2">
                   {project.technologies.map((tech, techIndex) => (
-                    <Badge 
+                    <Badge
                       key={techIndex}
                       variant="secondary"
                       className="bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
@@ -113,30 +115,21 @@ const Projects = () => {
                     </Badge>
                   ))}
                 </div>
-                
+
                 <div className="flex gap-3">
-                  <Button 
-                    variant="outline"
-                    size="sm"
-                    className="flex items-center gap-2 border-primary/30 text-primary hover:bg-primary/10"
-                    asChild
-                  >
-                    <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                      <ExternalLink size={16} />
-                      Live Demo
-                    </a>
-                  </Button>
-                  <Button 
-                    variant="ghost"
-                    size="sm"
-                    className="flex items-center gap-2 text-muted-foreground hover:text-foreground"
-                    asChild
-                  >
-                    <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
-                      <Github size={16} />
-                      Code
-                    </a>
-                  </Button>
+                  {project.liveUrl !== "#" && project.showLiveDemo !== false && (
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      className="flex items-center gap-2 border-primary/30 text-primary hover:bg-primary/10"
+                      asChild
+                    >
+                      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+                        <ExternalLink size={16} />
+                        Live Demo
+                      </a>
+                    </Button>
+                  )}
                 </div>
               </CardContent>
             </Card>

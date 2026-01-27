@@ -6,15 +6,15 @@ const Experience = () => {
   const experiences = [
     {
       company: "DocBrella",
-      position: "React Native Developer",
+      position: "Sr. Frontend Developer",
       duration: "Sep 2024 - Present",
       location: "Bangalore, India",
       description: "Developing a comprehensive healthcare platform mobile application connecting patients with healthcare providers. Implemented appointment booking, telemedicine consultations, prescription management, and health records storage with secure HIPAA-compliant data handling using React Native CLI.",
-      technologies: ["React Native CLI", "Telemedicine", "Healthcare APIs", "Firebase", "Secure Storage"]
+      technologies: [ "Telemedicine", "Healthcare APIs", "Firebase", "Secure Storage"]
     },
     {
       company: "Tienext",
-      position: "Frontend Engineer",
+      position: "Frontend Developer",
       duration: "Jul 2024 - Present",
       location: "Kolkata, India",
       description: "Developed and maintained high-quality web applications using ReactJS and MaterialUI, focusing on performance and responsive design. Collaborated with backend teams to implement seamless communication for payments. Participated in code reviews, testing, and debugging to ensure high-quality, scalable deliverables.",
@@ -22,7 +22,7 @@ const Experience = () => {
     },
     {
       company: "Orange Antelopes",
-      position: "Frontend Developer", 
+      position: "Jr. Frontend Developer", 
       duration: "Jan 2023 - June 2024",
       location: "Delhi, India",
       description: "Implemented features such as online assignment submissions, emergency notifications, and real-time dashboards for seamless user experience. Worked closely with design teams to implement pixel-perfect interfaces using Angular Material components.",
