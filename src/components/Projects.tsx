@@ -63,6 +63,14 @@ const Projects = () => {
       liveUrl: "https://play.google.com/store/apps/details?id=com.titandeploy.apps.wakandabooks",
       githubUrl: "#",
       featured: true
+    },
+    {
+      title: "Ecency Mobile",
+      description: "A revolutionary decentralized social blogging application that transforms the way users create, share, and monetize content through blockchain technology. Built on the Hive blockchain with React Native, this comprehensive platform empowers creators to publish content freely while earning real cryptocurrency rewards. Features a complete social blogging ecosystem with rich content creation capabilities, true decentralization, user ownership of accounts and data, and a sophisticated reward system where creators earn cryptocurrency for quality content and curators earn for discovering valuable posts.",
+      technologies: ["React Native", "Hive Blockchain", "Crypto JS", "AsyncStorage", "React Navigation", "Content Management"],
+      liveUrl: "https://play.google.com/store/apps/details?id=app.esteem.mobile.android&pcampaignid=web_share",
+      githubUrl: "#",
+      featured: true
     }
   ];
 

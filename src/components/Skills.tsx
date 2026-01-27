@@ -12,7 +12,7 @@ const Skills = () => {
     {
       icon: Wrench,
       title: "Frameworks & Libraries",
-      skills: ["ReactJS", "Angular", "MaterialUI", "TailwindCSS", "Next.js", "Angular Material", "React Native", "React Native CLI", "Expo", "NativeWind", "Gluestack"]
+      skills: ["ReactJS", "Angular", "MaterialUI", "TailwindCSS", "Next.js", "Angular Material", "React Native", "React Native CLI", "Expo", "NativeWind", "Gluestack", "React Navigation", "React Native Reanimated", "React Intl", "React Query", "React Native Gesture Handler", "Lottie Animations", "React Native Vector Icons", "React Native SVG", "React Native Webview"]
     },
     {
       icon: Palette,
@@ -22,7 +22,7 @@ const Skills = () => {
     {
       icon: Database,
       title: "Tools & Technologies",
-      skills: ["Git", "Version Control", "REST APIs", "Postman", "Scaler", "Performance Optimization", "Testing", "Debugging"]
+      skills: ["Git", "Version Control", "REST APIs", "Postman", "Scaler", "Firebase", "Hive Blockchain", "AsyncStorage", "Crypto JS", "Performance Optimization", "Testing", "Debugging"]
     }
   ];
 
