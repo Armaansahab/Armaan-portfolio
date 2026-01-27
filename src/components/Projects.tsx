@@ -36,6 +36,30 @@ const Projects = () => {
       liveUrl: "#",
       githubUrl: "#",
       featured: false
+    },
+    {
+      title: "DocBrella App",
+      description: "Comprehensive healthcare platform connecting patients with healthcare providers. Features appointment booking, telemedicine consultations, prescription management, and health records storage with secure HIPAA-compliant data handling.",
+      technologies: ["React Native CLI", "Telemedicine", "Healthcare APIs", "Secure Storage"],
+      liveUrl: "https://play.google.com/store/apps/details?id=com.docbrella.android&hl=en_IN",
+      githubUrl: "#",
+      featured: true
+    },
+    {
+      title: "Productiviti",
+      description: "Productivity suite mobile application for task management, time tracking, and team collaboration. Includes integrated calendar, project dashboards, and analytics to boost team efficiency.",
+      technologies: ["React Native", "Redux", "REST APIs", "Real-time Updates"],
+      liveUrl: "https://www.productiviti.io/",
+      githubUrl: "#",
+      featured: true
+    },
+    {
+      title: "Wakanda Books",
+      description: "All-in-one business management platform empowering African entrepreneurs to streamline operations. Simplifies inventory tracking, invoice generation, sales recording, and financial management. Enables small business owners to minimize administrative overhead and maximize growth opportunities across shops, salons, boutiques, and warehouses.",
+      technologies: ["React Native", "Firebase", "Business Analytics", "Inventory Management"],
+      liveUrl: "https://play.google.com/store/apps/details?id=com.titandeploy.apps.wakandabooks",
+      githubUrl: "#",
+      featured: true
     }
   ];
 
@@ -91,7 +115,7 @@ const Projects = () => {
                 </div>
                 
                 <div className="flex gap-3">
-                  {/* <Button 
+                  <Button 
                     variant="outline"
                     size="sm"
                     className="flex items-center gap-2 border-primary/30 text-primary hover:bg-primary/10"
@@ -101,8 +125,8 @@ const Projects = () => {
                       <ExternalLink size={16} />
                       Live Demo
                     </a>
-                  </Button> */}
-                  {/* <Button 
+                  </Button>
+                  <Button 
                     variant="ghost"
                     size="sm"
                     className="flex items-center gap-2 text-muted-foreground hover:text-foreground"
@@ -112,7 +136,7 @@ const Projects = () => {
                       <Github size={16} />
                       Code
                     </a>
-                  </Button> */}
+                  </Button>
                 </div>
               </CardContent>
             </Card>

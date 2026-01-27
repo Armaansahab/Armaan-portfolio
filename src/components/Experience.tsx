@@ -5,6 +5,14 @@ import { Calendar, MapPin } from "lucide-react";
 const Experience = () => {
   const experiences = [
     {
+      company: "DocBrella",
+      position: "React Native Developer",
+      duration: "Sep 2024 - Present",
+      location: "Bangalore, India",
+      description: "Developing a comprehensive healthcare platform mobile application connecting patients with healthcare providers. Implemented appointment booking, telemedicine consultations, prescription management, and health records storage with secure HIPAA-compliant data handling using React Native CLI.",
+      technologies: ["React Native CLI", "Telemedicine", "Healthcare APIs", "Firebase", "Secure Storage"]
+    },
+    {
       company: "Tienext",
       position: "Frontend Engineer",
       duration: "Jul 2024 - Present",

@@ -19,11 +19,11 @@ const Hero = () => {
               </span>
             </h1>
             <p className="text-xl md:text-2xl text-white/90 font-medium">
-              Frontend Developer & Angular Specialist
+              Frontend Developer React & React Native Specialist
             </p>
             <p className="text-lg text-white/80 max-w-2xl mx-auto">
               3+ years of experience building scalable web applications across multiple domains including 
-              school management, astro labs, and e-commerce projects.
+              school management, astro labs, and Mobile Application.
             </p>
           </div>
 
