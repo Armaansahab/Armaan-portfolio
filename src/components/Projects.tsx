@@ -51,7 +51,7 @@ const Projects = () => {
     {
       title: "Productiviti",
       description: "Productivity suite mobile application for task management, time tracking, and team collaboration. Includes integrated calendar, project dashboards, and analytics to boost team efficiency.",
-      technologies: ["React Native", "Redux", "REST APIs", "Real-time Updates", "Web-Hooks","GlueStack"],
+      technologies: ["React Native", "Redux", "REST APIs", "Real-time Updates", "Web-Hooks", "GlueStack"],
       liveUrl: "https://www.productiviti.io/",
       githubUrl: "#",
       featured: true
@@ -67,7 +67,7 @@ const Projects = () => {
     {
       title: "Ecency Mobile",
       description: "A revolutionary decentralized social blogging application that transforms the way users create, share, and monetize content through blockchain technology. Built on the Hive blockchain with React Native, this comprehensive platform empowers creators to publish content freely while earning real cryptocurrency rewards. Features a complete social blogging ecosystem with rich content creation capabilities, true decentralization, user ownership of accounts and data, and a sophisticated reward system where creators earn cryptocurrency for quality content and curators earn for discovering valuable posts.",
-      technologies: ["React Native", "Hive Blockchain", "Crypto JS", "AsyncStorage", "React Navigation", "React Native Camera"],
+      technologies: ["React Native", "Hive Blockchain", "Crypto JS", "AsyncStorage", "React Navigation", "React Native Camera", "Navigation"],
       liveUrl: "https://play.google.com/store/apps/details?id=app.esteem.mobile.android&pcampaignid=web_share",
       githubUrl: "#",
       featured: true
